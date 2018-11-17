@@ -25,7 +25,9 @@
 
 >2. Switch your branch to master branch
     `git checkout master`
-   **If there is any changes you have made on your previous branch if you want that changes to be updated in your previous branch use this command `git add filename`. if you do not want to track changes of previous branch just use `git stash` **
+
+   _If there is any changes you have made on your previous branch if you want that changes to be updated in your_ 
+_previous branch use this command `git add filename`. if you do not want to track changes of previous branch_ just use  `git stash` 
 
 >3.Update your Local development environment with newly created branches
          `git remote update origin --prune`
