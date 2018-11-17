@@ -4,15 +4,15 @@
        `git branch`
        output should be like this-
            > ankmishra126_snapdeal_transaction_scriptcd
-           >  master
-           > pulling_orders_from_Amazon
-           > pushing_raw_order_ES
-           > shopify_customerData
-           > shopify_order
-           > * shopify_transaction
+             master
+            pulling_orders_from_Amazon
+            pushing_raw_order_ES
+            shopify_customerData
+            shopify_order
+            * shopify_transaction
 
 
-Here * indicates your current branch name
+>Here * indicates your current branch name
 
 2. Switch your branch to master branch
     `git checkout master`
